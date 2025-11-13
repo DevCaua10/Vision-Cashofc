@@ -1,36 +1,62 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+💸 Vision Cash
 
-## Getting Started
+Vision Cash é uma aplicação moderna voltada para o gerenciamento financeiro inteligente.
+Seu objetivo é oferecer aos usuários uma visão clara e intuitiva das transações, histórico de notas e movimentações financeiras, tudo com um design sofisticado, responsivo e interativo.
 
-First, run the development server:
+🚀 Tecnologias Utilizadas
 
-```bash
+⚛️ React / Next.js – Estrutura moderna de front-end
+
+💅 Tailwind CSS – Estilização rápida e responsiva
+
+🧩 Shadcn/UI – Componentes reutilizáveis e acessíveis
+
+🎞️ Framer Motion – Animações fluidas e profissionais
+
+🔆 Spline 3D – Elementos visuais dinâmicos e 3D
+
+🎨 Lucide Icons – Ícones limpos e modernos
+
+🧠 JavaScript / JSX – Lógica e estrutura do projeto
+
+💡 Funcionalidades:
+
+- Dashboard financeiro com visual moderno
+
+- Histórico de transações de notas e valores
+
+- Visualização clara de ganhos e gastos
+
+- Navegação fluida entre telas
+
+- Tema escuro com gradientes suaves
+
+- Interface interativa com efeitos 3D e blur⚙️ Instalação e Execução
+
+Clone o repositório e instale as dependências:
+
+git clone https://github.com/DevCaua10/Cau-.git
+cd Cau-
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Acesse no navegador:
+👉 http://localhost:3000
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+O Vision Cash tem foco em estética e experiência do usuário, utilizando:
 
-## Learn More
+Gradientes sutis e iluminação 3D
 
-To learn more about Next.js, take a look at the following resources:
+Layouts centralizados e responsivos
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Paleta de cores com tons escuros e verde neon
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Animações suaves e elegantes
 
-## Deploy on Vercel
+👨‍💻 Desenvolvido por
+Cauã Sousa Ross
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+💼 GitHub: github.com/DevCaua10
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+📧 Email: sousacaua291@gmail.com
