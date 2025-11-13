@@ -3,6 +3,7 @@
 Vision Cash é uma aplicação moderna voltada para o gerenciamento financeiro inteligente.
 Seu objetivo é oferecer aos usuários uma visão clara e intuitiva das transações, histórico de notas e movimentações financeiras, tudo com um design sofisticado, responsivo e interativo.
 
+
 🚀 Tecnologias Utilizadas
 
 ⚛️ React / Next.js – Estrutura moderna de front-end
@@ -18,6 +19,8 @@ Seu objetivo é oferecer aos usuários uma visão clara e intuitiva das transaç
 🎨 Lucide Icons – Ícones limpos e modernos
 
 🧠 JavaScript / JSX – Lógica e estrutura do projeto
+
+
 
 💡 Funcionalidades:
 
